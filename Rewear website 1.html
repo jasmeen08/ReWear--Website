@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ReWear is a concept marketplace for discovering and giving pre-loved fashion a second life.">
+<meta name="theme-color" content="#f5f2ec">
+<title>ReWear | Give fashion a second life</title>
+<style>
+:root{--ink:#292b25;--muted:#77796f;--cream:#f5f2ec;--paper:#fffefa;--sage:#a8b19a;--sage-dark:#65745d;--line:#e5e1d8;--clay:#c7a58c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.topbar{background:#e8e9df;text-align:center;padding:8px 16px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#555d4d}.site-header{background:rgba(255,254,250,.96);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}.nav-wrap{max-width:1160px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-family:Georgia,serif;font-size:29px;letter-spacing:.12em}.logo span{color:var(--sage-dark)}nav{display:flex;gap:19px;align-items:center;flex-wrap:wrap}nav a{font-size:12px;color:#55584f}nav a:hover{color:var(--sage-dark)}.menu-btn{display:none;background:none;border:1px solid var(--line);padding:8px 12px}.container{max-width:1160px;margin:auto;padding:0 24px}.hero{display:grid;grid-template-columns:1.02fr .98fr;min-height:520px;background:#e9e7de}.hero-copy{padding:76px max(28px,calc((100vw - 1160px)/2)) 65px max(28px,calc((100vw - 1160px)/2));align-self:center}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-dark);font-weight:bold}.hero h1{font:normal clamp(42px,5.6vw,72px)/1.04 Georgia,serif;margin:20px 0}.hero p{max-width:430px;color:#62645b;font-size:15px}.hero-image{min-height:420px;background:linear-gradient(0deg,rgba(37,39,32,.12),rgba(37,39,32,.02)),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85') center/cover}.btn{display:inline-block;background:var(--ink);color:white;padding:13px 22px;border:0;cursor:pointer;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin:14px 8px 0 0}.btn.light{background:transparent;color:var(--ink);border:1px solid #aaa99f}.btn:hover{background:var(--sage-dark);color:white}.section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 36px}.section-head h2{font:normal clamp(31px,4vw,44px) Georgia,serif;margin:10px 0}.section-head p{color:var(--muted);font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{background:var(--paper);border:1px solid var(--line)}.product img{width:100%;height:270px;object-fit:cover;display:block;background:#e8e4dc}.product-info{padding:17px}.product-info small{color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}.product-info h3{font:normal 20px Georgia,serif;margin:6px 0}.price{font-size:13px}.tag{display:inline-block;background:#edf0e8;color:#56634f;padding:4px 8px;font-size:10px;margin-top:8px}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.panel{background:var(--paper);padding:30px;border:1px solid var(--line)}.panel h3{font:normal 26px Georgia,serif;margin:0 0 10px}.muted{color:var(--muted)}.field{margin:14px 0}.field label{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid var(--line);background:#fffefa;color:var(--ink)}.field textarea{min-height:100px;resize:vertical}.notice{font-size:12px;color:var(--muted);background:#f0eee7;padding:12px;margin-top:15px}.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}.stat{background:#f0eee7;padding:18px;text-align:center}.stat strong{display:block;font:normal 27px Georgia,serif}.stat span{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:24px;background:#eeece4}.step b{font:normal 25px Georgia,serif;color:var(--sage-dark)}.step h3{font:normal 20px Georgia,serif;margin:10px 0}.sustain{background:#e7e9df}.progress{height:9px;background:#d4d7ca;margin:15px 0 8px}.progress span{display:block;width:68%;height:100%;background:var(--sage-dark)}.footer{background:#292b25;color:#f5f2ec;padding:44px 24px}.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer p{color:#c7c8bd;font-size:12px}.footer a{font-size:12px;margin-right:14px}.status{font-size:12px;color:var(--sage-dark);margin-top:10px;min-height:18px}.center{text-align:center}.hidden{display:none!important}
+@media(max-width:800px){.nav-wrap{padding:14px 18px}.menu-btn{display:block}nav{display:none;position:absolute;top:62px;left:0;right:0;background:var(--paper);padding:18px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.hero{grid-template-columns:1fr}.hero-copy{padding:55px 25px}.hero-image{min-height:300px}.cards{grid-template-columns:repeat(2,1fr)}.product img{height:220px}.two-col{grid-template-columns:1fr;gap:25px}.steps{grid-template-columns:1fr}.section{padding:55px 0}}
+@media(max-width:520px){.cards{grid-template-columns:1fr 1fr;gap:10px}.product img{height:165px}.product-info{padding:11px}.product-info h3{font-size:16px}.product-info small{font-size:9px}.container{padding:0 16px}.stat-grid{gap:7px}.stat{padding:13px 6px}.stat strong{font-size:22px}.stat span{font-size:8px}}
+</style>
+</head>
+<body>
+<div class="topbar">A more thoughtful way to shop fashion · Buy less new, wear more loved</div>
+<header class="site-header"><div class="nav-wrap">
+<a class="logo" href="#home">re<span>wear</span>.</a>
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation">Menu</button>
+<nav id="nav"><a href="#home">Home</a><a href="#browse">Browse clothes</a><a href="#sell">Sell an item</a><a href="#dashboard">My dashboard</a><a href="#rewards">Rewards</a><a href="#sustainability">Sustainability</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="hero-copy"><div class="eyebrow">Pre-loved. Re-loved. Reworn.</div><h1>Give fashion<br>a second life.</h1><p>Discover pre-loved pieces, pass on the clothes you no longer wear and make more considered choices with ReWear.</p><a class="btn" href="#browse">Explore the edit</a><a class="btn light" href="#sell">Sell with us</a></div><div class="hero-image" role="img" aria-label="Fashion shoppers browsing clothing"></div></section>
+<section class="section" id="browse"><div class="container"><div class="section-head"><div class="eyebrow">The ReWear edit</div><h2>Find your next favourite</h2><p>Explore a small selection of example pre-loved pieces. Product listings shown here are demonstration content for this website concept.</p></div>
+<div class="cards">
+<article class="product"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80" alt="Neutral tailored jacket"><div class="product-info"><small>Outerwear · Example listing</small><h3>Classic tailored jacket</h3><div class="price">£32.00</div><span class="tag">Pre-loved</span></div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=700&q=80" alt="Denim jeans"><div class="product-info"><small>Denim · Example listing</small><h3>Everyday straight-leg denim</h3><div class="price">£24.00</div><span class="tag">Pre-loved</span></div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=80" alt="Neutral handbag"><div class="product-info"><small>Accessories · Example listing</small><h3>Minimal everyday bag</h3><div class="price">£28.00</div><span class="tag">Pre-loved</span></div></article>
+</div><p class="center muted" style="font-size:11px;margin-top:20px">Illustrative listings only. Buying, checkout and seller accounts are not connected to a live marketplace.</p></div></section>
+<section class="section" id="sell" style="background:#eeece4"><div class="container two-col"><div><div class="eyebrow">Pass it on</div><h2 style="font:normal 42px Georgia,serif">Your wardrobe has more stories to tell.</h2><p class="muted">Give a well-loved piece a new home. Use this sample form to see how a seller listing could be started on ReWear.</p><div class="notice">The form is a front-end demonstration. It does not publish a real listing or collect payments.</div></div><div class="panel"><h3>Start a listing</h3><form id="sellForm"><div class="field"><label for="item">Item name</label><input id="item" required placeholder="e.g. Linen blazer"></div><div class="field"><label for="category">Category</label><select id="category"><option>Clothing</option><option>Shoes</option><option>Bags</option><option>Accessories</option></select></div><div class="field"><label for="condition">Condition</label><select id="condition"><option>Very good</option><option>Good</option><option>Like new</option><option>Well loved</option></select></div><div class="field"><label for="itemPhoto">Item photo</label><input id="itemPhoto" type="file" accept="image/*"><p class="muted" style="font-size:11px;margin:6px 0 0">Choose a photo from your phone to preview it on your listing.</p><img id="photoPreview" class="hidden" alt="Selected item preview" style="width:100%;max-height:220px;object-fit:cover;margin-top:12px"></div><button class="btn" type="submit">Preview listing</button><div class="status" id="sellStatus" aria-live="polite"></div></form></div></div></section>
+<section class="section" id="dashboard"><div class="container"><div class="section-head"><div class="eyebrow">Your space</div><h2>Your ReWear dashboard</h2><p>A proposed dashboard concept to help members keep track of their activity.</p></div><div class="panel"><h3>Welcome back</h3><p class="muted">Your activity at a glance</p><div class="stat-grid"><div class="stat"><strong>03</strong><span>Saved items</span></div><div class="stat"><strong>120</strong><span>Example points</span></div><div class="stat"><strong>02</strong><span>Items listed</span></div></div><p class="muted" style="font-size:12px">These are sample figures for the prototype, not live account information.</p></div></div></section>
+<section class="section" id="rewards" style="background:#eeece4"><div class="container two-col"><div><div class="eyebrow">A little thank you</div><h2 style="font:normal 42px Georgia,serif">Good choices deserve a reward.</h2><p class="muted">The proposed ReWear rewards programme could recognise activities such as buying and selling pre-loved fashion. Members could collect points and exchange them for future benefits.</p><a class="btn" href="#dashboard">View dashboard concept</a></div><div class="panel"><h3>ReWear Rewards</h3><div class="stat-grid"><div class="stat"><strong>120</strong><span>Sample points</span></div><div class="stat"><strong>150</strong><span>Next reward</span></div><div class="stat"><strong>80%</strong><span>Progress</span></div></div><div class="progress"><span style="width:80%"></span></div><p class="muted" style="font-size:12px">Illustrative rewards display. No points are currently earned or redeemable.</p></div></div></section>
+<section class="section sustain" id="sustainability"><div class="container two-col"><div><div class="eyebrow">Wear with purpose</div><h2 style="font:normal 42px Georgia,serif">Small choices. A different future.</h2><p class="muted">Choosing pre-loved clothing can help extend the life of garments and reduce demand for new purchases. ReWear's proposed tracker would make sustainability information easier for customers to understand.</p></div><div class="panel"><h3>Your impact, made visible</h3><p class="muted">Example sustainability dashboard</p><div class="stat-grid"><div class="stat"><strong>5</strong><span>Items re-loved</span></div><div class="stat"><strong>12 kg</strong><span>Illustrative CO₂e</span></div><div class="stat"><strong>3</strong><span>Garments passed on</span></div></div><p class="muted" style="font-size:12px">Figures are placeholders to demonstrate the proposed feature. They are not measured environmental savings.</p></div></div></section>
+<section class="section" id="contact"><div class="container two-col"><div><div class="eyebrow">We'd love to hear from you</div><h2 style="font:normal 42px Georgia,serif">Let's keep fashion moving.</h2><p class="muted">Questions, ideas or feedback about ReWear? Send a message using the demonstration contact form.</p><p class="muted" style="font-size:12px">This prototype does not send or store messages.</p></div><div class="panel"><h3>Contact us</h3><form id="contactForm"><div class="field"><label for="name">Your name</label><input id="name" required placeholder="Name"></div><div class="field"><label for="email">Email address</label><input id="email" type="email" required placeholder="you@example.com"></div><div class="field"><label for="message">Message</label><textarea id="message" required placeholder="How can we help?"></textarea></div><button class="btn" type="submit">Preview message</button><div class="status" id="contactStatus" aria-live="polite"></div></form></div></div></section>
+</main>
+<footer class="footer"><div class="footer-inner"><div><a class="logo" href="#home" style="color:#f5f2ec">rewear.</a><p>Give fashion a second life.</p></div><div><a href="#browse">Browse</a><a href="#sell">Sell</a><a href="#sustainability">Our impact</a><a href="#contact">Contact</a><p>© 2026 ReWear · Student website prototype</p></div></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+let selectedPhotoUrl='';
+const itemPhoto=document.getElementById('itemPhoto');
+itemPhoto.addEventListener('change',()=>{
+  const file=itemPhoto.files && itemPhoto.files[0];
+  const preview=document.getElementById('photoPreview');
+  if(!file){selectedPhotoUrl='';preview.classList.add('hidden');return;}
+  selectedPhotoUrl=URL.createObjectURL(file);
+  preview.src=selectedPhotoUrl;
+  preview.classList.remove('hidden');
+});
+document.getElementById('sellForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const item=document.getElementById('item').value.trim();
+  const category=document.getElementById('category').value;
+  const condition=document.getElementById('condition').value;
+  const card=document.createElement('article');
+  card.className='product';
+  const image=document.createElement('img');
+  image.alt=item;
+  image.src=selectedPhotoUrl || 'https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80';
+  const info=document.createElement('div');
+  info.className='product-info';
+  const small=document.createElement('small');
+  small.textContent=category+' · Your preview';
+  const heading=document.createElement('h3');
+  heading.textContent=item;
+  const price=document.createElement('div');
+  price.className='price';
+  price.textContent='Price to be added';
+  const tag=document.createElement('span');
+  tag.className='tag';
+  tag.textContent=condition;
+  info.append(small,heading,price,tag);
+  card.append(image,info);
+  document.querySelector('#browse .cards').prepend(card);
+  document.getElementById('sellStatus').textContent=`"${item}" has been added to the page as a listing preview. It is not published to a live marketplace.`;
+  document.getElementById('browse').scrollIntoView({behavior:'smooth'});
+});
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('contactStatus').textContent='Your message preview is ready. This demonstration does not send or store messages.';});
+</script>
+</body></html>
